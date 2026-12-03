@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tattoo With Twist - Raigarh | Bhilai | Raipur | Raurkela | 50% OFF</title>
+<style>
+body{margin:0;background:#0a0a0a;color:#fff;font-family:Arial}
+a{color:#fff;text-decoration:none}
+.top{background:#ff2a2a;text-align:center;padding:8px;font-weight:bold;font-size:14px}
+header{padding:20px;text-align:center}
+h1{font-size:32px;margin:5px} h1 span{color:#ff2a2a}
+.btn{display:inline-block;background:#ff2a2a;padding:12px 20px;border-radius:25px;font-weight:bold;margin:5px}
+.btn2{background:#222;border:1px solid #444}
+.card{background:#151515;border:1px solid #2a2a2a;border-radius:14px;padding:16px;margin:14px}
+.offer{border:2px dashed #ff2a2a;background:#1f0a0a}
+input,select{width:100%;padding:12px;margin:6px 0;border-radius:10px;border:1px solid #333;background:#111;color:#fff}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gallery div{background:#222;border-radius:12px;padding:30px 10px;text-align:center;font-size:28px}
+.gallery small{display:block;font-size:13px;color:#ccc;margin-top:5px}
+</style></head><body>
+
+<div class="top">🔥 50% OFF All Tattoos | Mon - Thu | Tattoo With Twist</div>
+
+<header>
+<h1>TATTOO <span>WITH TWIST</span></h1>
+<p>4 Branches: Raigarh • Bhilai • Raipur • Raurkela<br>Open 24 Hours • Arts & Entertainment</p>
+<p>Custom Tattoo • Cover-Up • Tattoo Removal • Piercing</p>
+<a class="btn" href="https://wa.me/919926650168?text=Hi%20Tattoo%20With%20Twist!%20I%20want%20to%20book%20a%20tattoo">📲 Book on WhatsApp</a>
+<a class="btn btn2" href="#offers">View Offers</a>
+</header>
+
+<div class="card offer" id="offers">
+<h2>🎁 Live Offers - Limited Time</h2>
+<p><b>1. 50% OFF All Tattoos</b><br>Every Mon - Thu. All designs, all sizes.</p>
+<p><b>2. 2 Friends, Same Tattoo - Save 30%</b><br>Bring a friend, get matching tattoo, both save 30%.</p>
+<p><b>3. Free Consultation</b><br>Design idea discuss karo, free me.</p>
+<a class="btn" href="https://wa.me/919926650168?text=Hi!%20I%20want%20to%20claim%2050%25%20OFF%20offer">Claim 50% OFF →</a>
+</div>
+
+<div class="card">
+<h2>🖼️ Gallery - Tap to Book</h2>
+<div class="gallery">
+<div>🐉<small>Dragon - ₹3,999</small><br><a class="btn" style="padding:6px 12px;font-size:13px" href="https://wa.me/919926650168?text=I%20want%20Dragon%20tattoo">Book</a></div>
+<div>🦁<small>Lion - ₹2,999</small><br><a class="btn" style="padding:6px 12px;font-size:13px" href="https://wa.me/919926650168?text=I%20want%20Lion%20tattoo">Book</a></div>
+<div>🌸<small>Floral - ₹1,999</small><br><a class="btn" style="padding:6px 12px;font-size:13px" href="https://wa.me/919926650168?text=I%20want%20Floral%20tattoo">Book</a></div>
+<div>✝️<small>Religious - ₹2,499</small><br><a class="btn" style="padding:6px 12px;font-size:13px" href="https://wa.me/919926650168?text=I%20want%20Religious%20tattoo">Book</a></div>
+</div>
+</div>
+
+<div class="card">
+<h2>🧮 Price Calculator</h2>
+<label>Size</label><select id="size"><option value="999">Small (2-3 inch) - ₹999</option><option value="2499">Medium (4-6 inch) - ₹2,499</option><option value="4999">Large (7-10 inch) - ₹4,999</option></select>
+<label>Day</label><select id="day"><option value="0.5">Mon-Thu (50% OFF)</option><option value="1">Fri-Sun (Normal)</option></select>
+<button class="btn" onclick="calc()">Calculate Price</button>
+<p id="price" style="font-weight:bold;margin-top:10px"></p>
+<script>function calc(){let s=+document.getElementById('size').value;let d=+document.getElementById('day').value;let p=Math.round(s*d);document.getElementById('price').innerText='Your Price: ₹'+p+' (After Offer)';}</script>
+</div>
+
+<div class="card">
+<h2>🎨 Design Generator - Instant Card</h2>
+<input id="idea" placeholder="Example: Lion with name, on forearm">
+<button class="btn" onclick="gen()">Generate Design Card</button>
+<p id="gtext"></p>
+<script>function gen(){let v=document.getElementById('idea').value||'Custom Tattoo';document.getElementById('gtext').innerHTML='<b>'+v+'</b><br>Style: Black & Grey • Tattoo With Twist • Show this to artist for final design.';}</script>
+</div>
+
+<div class="card">
+<h2>📍 Our Branches</h2>
+<p><b>1. Raigarh (Main)</b><br>1st Floor, Grand Mall, Gauri Shankar Mandir, Raigarh, C.G</p>
+<p><b>2. Bhilai</b><br>Tattoo With Twist, Bhilai</p>
+<p><b>3. Raipur</b><br>Tattoo With Twist, Raipur</p>
+<p><b>4. Raurkela</b><br>Tattoo With Twist, Raurkela</p>
+<p>📞 +91 99266 50168 • Open 24 Hours</p>
+<a class="btn btn2" href="https://wa.me/919926650168">Chat on WhatsApp</a>
+</div>
+<p style="text-align:center;color:#777;padding:10px;font-size:12px">Demo Website • Made for Tattoo With Twist • Your photos will be added after approval</p>
+</body></html>
